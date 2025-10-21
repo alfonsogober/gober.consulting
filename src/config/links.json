@@ -1,0 +1,20 @@
+[
+  {
+    "name": "GitHub",
+    "url": "https://github.com",
+    "logo": "https://github.com/favicon.ico",
+    "active": true
+  },
+  {
+    "name": "LinkedIn",
+    "url": "https://linkedin.com",
+    "logo": "https://linkedin.com/favicon.ico",
+    "active": true
+  },
+  {
+    "name": "Twitter",
+    "url": "https://twitter.com",
+    "logo": "https://twitter.com/favicon.ico",
+    "active": true
+  }
+]
